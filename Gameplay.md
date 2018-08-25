@@ -1,3 +1,13 @@
+# How to play
+
+Use UP/DOWN/LEFT/RIGHT to move all numbers to respective ways
+
+2 Equal numbers will combine to create a bigger number
+
+The game will end when there are no possible moves left
+
+You can rewind your move once by pressing REWIND key
+
 # Modifications
 
 ![](https://i.imgur.com/cLyROPB.png)
