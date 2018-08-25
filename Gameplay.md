@@ -8,6 +8,8 @@ The game will end when there are no possible moves left
 
 You can rewind your move once by pressing REWIND key
 
+Press ESC to pause the game
+
 # Modifications
 
 ![](https://i.imgur.com/cLyROPB.png)
