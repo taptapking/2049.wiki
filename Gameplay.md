@@ -34,17 +34,23 @@ This mod cuts your score in half (x0.5 times)
 
 Normally, the game only spawns "2" or "4" blocks. With Hard-Rock mod enabled. the game will spawn "8" blocks which makes the game harder
 
+This mod gives 6% bonus to your score (x1.06 times)
+
 ## Hidden
 
 ![](https://i.imgur.com/2ExWU0g.png)
 
 Hidden hides all numbers greater than 16. You have to remember those on your own
 
+This mod gives 12% bonus to your score (x1.12 times)
+
 ## Flashlight with enhanced mode disabled
 
 ![](https://i.imgur.com/5qCTddt.png)
 
 Flashlight restricts view area, and that visible area will shrink when you're about to lose
+
+This mod gives 12% bonus to your score (x1.12 times)
 
 ![](https://i.imgur.com/LP1VxUP.png)
 
