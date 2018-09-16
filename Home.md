@@ -1,4 +1,4 @@
-Welcome to the 2048 wiki!
+Welcome to the 2049 wiki!
 # Introduction
 ![](https://i.imgur.com/DRUDq38.png)
 
